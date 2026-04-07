@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-blue: #1e3a8a; /* Royal Navy */
+  --color-slate-gray: #475569;
+  --color-gold-accent: #c5a059;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-midnight-blue font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.modern-classic-card {
+  @apply bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-300;
+}
+
+.section-padding {
+  @apply py-16 md:py-24 px-6 md:px-12 max-w-7xl mx-auto;
+}
